@@ -1,0 +1,6 @@
+{
+  "name": "Smart Irrigation Tanzania",
+  "description": "Jukwaa mahiri linalounganisha sensa za IoT na utabiri wa satelaiti ili kusaidia wahandisi na wakulima wa Tanzania kusimamia umwagiliaji kwa usahihi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
